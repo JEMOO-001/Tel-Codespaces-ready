@@ -1,0 +1,15 @@
+{
+  "name": "telegram-bridge",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bullseye",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ]
+    }
+  },
+  "postCreateCommand": "python --version",
+  "forwardPorts": [8080],
+  "remoteUser": "vscode"
+}
